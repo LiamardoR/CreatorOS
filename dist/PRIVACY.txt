@@ -1,0 +1,16 @@
+CreatorOS 1.5.0 • Privacy and data controls
+
+CreatorOS is an independent Windows app by LiamardoR. It uses YouTube API Services when you choose to connect. By using YouTube features you agree to YouTube’s Terms of Service at https://www.youtube.com/t/terms. Google’s privacy policy is at https://policies.google.com/privacy.
+
+Local storage
+Preferences, the demo profile, ideas, scripts, thumbnails, manual totals, projects and goals are stored on this PC in your Windows profile. A goal can retain the channel ID used for matching. AI Ideas uses local templates. CreatorOS does not send drafts or analytics to a developer-operated server or include usage telemetry.
+
+Google connection
+If you connect, CreatorOS opens Google sign-in in your browser. It uses read-only access to request your channel profile, statistics, uploads (including non-public uploads available to you), video metadata, daily analytics, watch time and traffic sources. It uses these to display reports, the video library, calendar entries and goal progress. Requests go to Google and YouTube. Loading thumbnails and avatars also contacts Google servers. Links you open use your browser. No uploads, edits or publishing are performed by CreatorOS.
+
+The app encrypts the OAuth client configuration and refresh token using Electron safeStorage on Windows. Access tokens and fetched reports are used in memory. Images may be cached locally. A manually entered subscriber snapshot is linked to the channel and expires after 24 hours or when the rounded count changes.
+
+Your controls
+Use Settings to disconnect. The app attempts to revoke the grant and removes the local refresh token. You can revoke access separately at https://myaccount.google.com/connections. Remove the client under App owner settings after disconnecting. Disconnecting keeps local drafts and goals. Delete these individually inside the app. To clear all local app data, export anything you need, disconnect, close every CreatorOS window and remove the CreatorOS profile folder under %APPDATA%. This permanently removes local work. Exported copies and the original OAuth file are separate.
+
+Workspace exports can contain drafts, profile details, goals and channel IDs. Treat them as private. Do not post personal information, private analytics, credentials or logs with sensitive data to GitHub. For general questions use https://github.com/LiamardoR/CreatorOS/issues.

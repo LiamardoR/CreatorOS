@@ -1,0 +1,15 @@
+Connect your channel • CreatorOS 1.5
+
+Demo data and local planning work without Google. This release has no shared Google client. Each new installation needs a Google desktop OAuth client for the connected features.
+
+1. Open https://console.cloud.google.com/ and select or create a project.
+2. Enable YouTube Data API v3 and YouTube Analytics API in that project.
+3. Configure the audience and consent information in Google Auth Platform. For an external project in testing, add the Google account you plan to sign in with as a test user.
+4. In Clients, create an OAuth client with application type Desktop app. Download the client JSON to a private folder. Never commit it or send it to a maintainer.
+5. Select Connect YouTube in CreatorOS. Use the setup file option to import the JSON. Follow the sign-in prompt in your browser, choose the Google account or Brand Account that owns the channel and approve read-only access.
+6. Check the channel name and report dates. YouTube rounds subscriber totals, and recent Analytics days may still be processing. Refresh YouTube to request updated reports.
+
+If access expires, sign in again. If analytics are unavailable, check both APIs and your account permissions. Disconnect in Settings to change accounts. See Credits for data controls and support.
+
+Google desktop OAuth documentation
+https://developers.google.com/identity/protocols/oauth2/native-app

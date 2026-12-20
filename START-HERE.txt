@@ -1,0 +1,12 @@
+CreatorOS 1.5.1 for Windows x64
+
+Extract the whole ZIP to a new folder. Open CreatorOS.exe and keep its companion files together. This portable build is unsigned. Only run a download whose origin you trust. Compare the ZIP SHA-256 hash against the release checksum before opening it.
+
+Choose a display name, language and theme. Connect YouTube to see real data. If you skip sign-in, a demo account shows fictional stats and uploads until you connect in Settings. Google is optional. For connected analytics, open Credits and choose YouTube setup. A desktop OAuth client JSON is required.
+
+Updating from 1.4? Close the old app first. Settings and drafts use the existing Windows profile. Use Credits to replay setup. If you pinned an older copy, update your shortcut to point to this version.
+
+Use Settings to export a workspace copy. There is no in-app restore command. The release is portable but your workspace stays on this PC.
+
+See Credits for privacy information and licenses. Electron and Chromium notices are included in the application folder.
+https://github.com/LiamardoR/CreatorOS/issues

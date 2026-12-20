@@ -5,6 +5,11 @@ import { pathToFileURL } from 'node:url';
 import { apiError, authorize, LoginRequired, message, parseClient, PublicError, refreshToken, revoke, } from './google.js';
 import { getChannel, getReport, getUploads } from './youtube.js';
 const destinations = {
+    author: 'https://github.com/LiamardoR',
+    issues: 'https://github.com/LiamardoR/CreatorOS/issues',
+    updates: 'https://github.com/LiamardoR/CreatorOS/releases',
+    terms: 'https://www.youtube.com/t/terms',
+    google: 'https://policies.google.com/privacy',
     data: 'https://console.cloud.google.com/apis/library/youtube.googleapis.com',
     analytics: 'https://console.cloud.google.com/apis/library/youtubeanalytics.googleapis.com',
     audience: 'https://console.cloud.google.com/auth/audience',
@@ -263,6 +268,9 @@ export function registerConnection(dev) {
     });
     ipcMain.handle('youtube:setup', (event, destination) => {
         trusted(event);
+        const docs = { notices: 'NOTICES.txt', privacy: 'PRIVACY.txt', guide: 'YOUTUBE.txt' };
+        if (typeof destination === 'string' && Object.hasOwn(docs, destination))
+            return shell.openPath(join(app.getAppPath(), 'dist', docs[destination]));
         if (typeof destination === 'string' && Object.hasOwn(destinations, destination))
             return shell.openExternal(destinations[destination]);
     });
