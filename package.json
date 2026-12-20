@@ -1,0 +1,14 @@
+{
+  "name": "creatoros",
+  "productName": "CreatorOS",
+  "version": "1.4.1",
+  "type": "module",
+  "main": "dist-electron/main.js",
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  }
+}

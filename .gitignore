@@ -1,0 +1,13 @@
+node_modules/
+release/
+*.log
+*.bin
+.env*
+client_secret*.json
+credentials*.json
+*token*.json
+*.pem
+*.key
+*.pfx
+*.exe
+*.zip
